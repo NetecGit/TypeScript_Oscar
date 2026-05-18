@@ -1,0 +1,1 @@
+Link: https://sce.netec.com/encuestas/login
